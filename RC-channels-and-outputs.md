@@ -6,9 +6,17 @@
 4. Ruddle
 5. Prerotator
 6. Elevator
-7. Arm
-8. Flight mode
-9. Release switch
+7. 
+8.
+9.
+10.
+11.
+12.
+13.
+14. Flight modes
+15. Arm
+16. Release switch
+
 
 
 # MAIN outputs
