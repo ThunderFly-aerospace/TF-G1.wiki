@@ -30,8 +30,8 @@
 8. 
 
 # AUX outputs
-1. Prerotator
-2. Release device
+1. (CH5) Prerotator
+2. (CH16) Release device
 3.
 4.
 5.
