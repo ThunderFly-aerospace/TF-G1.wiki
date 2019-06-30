@@ -1,9 +1,9 @@
 # RC channels
 
-1. Roll
+1. Throttle
 2. Pitch
-3. Throttle
-4. Ruddle
+3. Roll
+4. Yaw
 5. Prerotator
 6. Elevator
 7. 
