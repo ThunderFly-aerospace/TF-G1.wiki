@@ -20,9 +20,9 @@
 
 
 # MAIN outputs
-1. Rotor head - L
-2. Rotor head - R
-3. Prerotator (alternatively elevator)
+1. Rotor head - R
+2. Rotor head - L
+3. Elevator
 4. Rudder (and elevator)
 5. Rudder (and elevator)
 6. Throttle
