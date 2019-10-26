@@ -4,8 +4,8 @@
 2. Pitch
 3. Roll
 4. Yaw
-5. Prerotator
-6. Elevator
+5. Prerotator (left slider)
+6. Elevator (right slider)
 7. 
 8.
 9.
@@ -22,16 +22,16 @@
 # MAIN outputs
 1. Rotor head - R
 2. Rotor head - L
-3. Elevator
-4. Rudder (and elevator)
-5. Rudder (and elevator)
-6. Throttle
+3. A-tail - R
+4. A-tail - L
+5. Throttle
+6. Prerotator
 7. Front wheel
-8. 
+8. Release device
 
 # AUX outputs
-1. (CH5) Prerotator
-2. (CH16) Release device
+1.
+2.
 3.
 4.
 5.
