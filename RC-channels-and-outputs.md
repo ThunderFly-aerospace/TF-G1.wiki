@@ -20,14 +20,14 @@
 
 
 # MAIN outputs
-1. Rotor head - R
-2. Rotor head - L
-3. A-tail - R
-4. A-tail - L
-5. Throttle
+1. Rotor head - R (PITCH, ROLL)
+2. Rotor head - L (PITCH, ROLL)
+3. A-tail - R (YAW, AUX2)
+4. A-tail - L (YAW, AUX2)
+5. Throttle (THROTTLE)
 6. Prerotator (AUX1)
 7. Front wheel (YAW)
-8. Release device (AUX2)
+8. Release device (AUX3)
 
 # AUX outputs
 1.
