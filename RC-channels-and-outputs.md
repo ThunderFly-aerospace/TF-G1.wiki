@@ -25,9 +25,9 @@
 3. A-tail - R
 4. A-tail - L
 5. Throttle
-6. Prerotator
-7. Front wheel
-8. Release device
+6. Prerotator (AUX1)
+7. Front wheel (YAW)
+8. Release device (AUX2)
 
 # AUX outputs
 1.
